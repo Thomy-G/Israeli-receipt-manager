@@ -1,0 +1,10 @@
+{
+  "name": "ReceiptVault AI",
+  "description": "AI OCR receipt scanner, expense transformer for Excel & Firefly III, price trend tracker, spending analytics, and encrypted cross-device sync.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
